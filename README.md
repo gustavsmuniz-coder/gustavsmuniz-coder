@@ -87,6 +87,10 @@ Contribuí com a **ideia do projeto** e auxiliei na organização e estruturaç�
 ### `05 // GUILD RECORDS — GITHUB`
 
 <p align="center">
+  <img src="./assets/achievements.svg" width="480" alt="Conquistas de Gustavo Suzart calculadas com os critérios do Metrics com base na atividade pública do GitHub" />
+</p>
+
+<p align="center">
   <img src="./assets/calendar.svg" width="600" alt="Calendário 3D de contribuições de gustavsmuniz-coder nos últimos 12 meses" />
 </p>
 
