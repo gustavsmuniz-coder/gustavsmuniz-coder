@@ -60,6 +60,10 @@ Estou estudando **TypeScript e React Native**.
 ### `04 // SOUNDTRACK` · Spotify
 
 <p align="center">
+  <a href="https://open.spotify.com/user/31ufuctqvilihzpxxxsk47gv7xaq"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ufuctqvilihzpxxxsk47gv7xaq&amp;cover_image=true&amp;theme=spotify-embed&amp;mode=dark&amp;background_color=0d1117&amp;bar_color=dc143c&amp;show_offline=true" width="460" alt="O que estou ouvindo no Spotify" /></a>
+</p>
+
+<p align="center">
   <a href="https://open.spotify.com/user/31ufuctqvilihzpxxxsk47gv7xaq"><img src="https://img.shields.io/badge/Meu_perfil_no_Spotify-161B22?style=for-the-badge&amp;logo=spotify&amp;logoColor=1ED760" alt="Abrir meu perfil no Spotify" /></a>
 </p>
 
