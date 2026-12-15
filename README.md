@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/spider-noir-glow.svg" width="100%" alt="Máscara do Spider-Noir com olhos que brilham e piscam no escuro" />
+<img src="./assets/spider-noir-glow.svg" width="100%" alt="Máscara do Spider-Noir na penumbra com falhas de luz nas lentes" />
 
 # Gustavo Suzart Muniz
 
