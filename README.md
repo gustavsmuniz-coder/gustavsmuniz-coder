@@ -32,6 +32,10 @@ gustavo@noir-knight:~$ systemctl status portfolio
 
 ### `02 // CHARACTER PROFILE`
 
+<p align="center">
+  <img src="./assets/status.svg" width="100%" alt="Gustavo Suzart Muniz, desenvolvedor e artista 3D da Bahia. Estudando TypeScript e React Native." />
+</p>
+
 Estudante do **3º ano do curso Técnico em Informática** no **CEEINFOR – Centro Estadual de Educação, Inovação e Formação da Bahia Mãe Stella**, com conclusão prevista para **2026**.
 
 Tenho interesse em desenvolvimento de software, aplicações web, sensores e experiências digitais. Também trabalho com modelagem 3D e ferramentas de criação interativa.
@@ -75,6 +79,10 @@ Contribuí com a **ideia do projeto** e auxiliei na organização e estruturaç�
 > Alguns repositórios ainda são privados. As descrições acima refletem projetos realizados, sem apresentar links inacessíveis como se fossem públicos.
 
 ### `05 // GUILD RECORDS — GITHUB`
+
+<p align="center">
+  <img src="./assets/calendar.svg" width="600" alt="Calendário 3D de contribuições de gustavsmuniz-coder nos últimos 12 meses" />
+</p>
 
 <div align="center">
 
