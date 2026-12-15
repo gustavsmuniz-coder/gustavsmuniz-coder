@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - .github/workflows/calendar.yml
+      - .github/achievements.py
 permissions:
   contents: write
 jobs:
@@ -13,6 +14,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar conquistas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/achievements.py
+          git add assets/achievements.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Atualiza conquistas públicas"
+            git push
+          fi
       - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -21,14 +33,4 @@ jobs:
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugins_errors_fatal: yes
-      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: gustavsmuniz-coder
-          filename: assets/achievements.svg
-          base: ""
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_limit: 9
           plugins_errors_fatal: yes
