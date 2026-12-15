@@ -57,7 +57,13 @@ Estou estudando **TypeScript e React Native**.
 
 </details>
 
-### `04 // GUILD RECORDS` · Atividade no GitHub
+### `04 // SOUNDTRACK` · Spotify
+
+<p align="center">
+  <a href="https://open.spotify.com/user/31ufuctqvilihzpxxxsk47gv7xaq"><img src="https://img.shields.io/badge/Meu_perfil_no_Spotify-161B22?style=for-the-badge&amp;logo=spotify&amp;logoColor=1ED760" alt="Abrir meu perfil no Spotify" /></a>
+</p>
+
+### `05 // GUILD RECORDS` · Atividade no GitHub
 
 <div align="center">
 
