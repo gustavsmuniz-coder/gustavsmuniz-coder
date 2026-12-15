@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="162" viewBox="0 0 900 162" role="img" aria-labelledby="title">
+  <title id="title">Noir Knight — olhos brancos piscando no escuro</title>
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#fff"/><stop offset=".72" stop-color="#f5f8ff"/><stop offset="1" stop-color="#a6b1c4"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-120%" width="220%" height="340%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <path id="eye" d="M316 67 Q367 45 426 84 Q371 120 316 67Z"/>
+    <clipPath id="lids">
+      <path d="M305 67 Q367 5 437 84 Q373 151 305 67Z">
+        <animate attributeName="d" dur="6s" repeatCount="indefinite"
+          keyTimes="0;.34;.357;.364;.395;.77;.786;.798;.83;1"
+          values="M305 67 Q367 5 437 84 Q373 151 305 67Z;M305 67 Q367 5 437 84 Q373 151 305 67Z;M305 67 Q367 87 437 84 Q373 88 305 67Z;M305 67 Q367 87 437 84 Q373 88 305 67Z;M305 67 Q367 5 437 84 Q373 151 305 67Z;M305 67 Q367 5 437 84 Q373 151 305 67Z;M305 67 Q367 87 437 84 Q373 88 305 67Z;M305 67 Q367 87 437 84 Q373 88 305 67Z;M305 67 Q367 5 437 84 Q373 151 305 67Z;M305 67 Q367 5 437 84 Q373 151 305 67Z"/>
+      </path>
+    </clipPath>
+    <g id="side">
+      <g clip-path="url(#lids)">
+        <use href="#eye" fill="url(#light)"/>
+        <ellipse cx="380" cy="80" rx="8" ry="20" fill="#131722"/>
+        <circle cx="377" cy="73" r="3" fill="white"/>
+      </g>
+      <path d="M315 88L337 103L326 100Z" fill="#ba243c"/>
+    </g>
+  </defs>
+  <rect width="900" height="162" rx="10" fill="#030407"/>
+  <g opacity=".46" filter="url(#glow)">
+    <use href="#side"/><use href="#side" transform="translate(900 0) scale(-1 1)"/>
+  </g>
+  <use href="#side"/><use href="#side" transform="translate(900 0) scale(-1 1)"/>
+</svg>
