@@ -44,13 +44,19 @@ Tenho interesse em desenvolvimento de software, aplicações web, sensores e exp
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-202127?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-202127?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-202127?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-202127?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-202127?style=for-the-badge&logo=dotnet&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-202127?style=for-the-badge&logo=blender&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-202127?style=for-the-badge&logo=unity&logoColor=white)
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" title="Node.js" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" title="C#" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/blender/blender-original.svg" width="48" height="48" alt="Blender" title="Blender" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/unity/unity-original.svg" width="48" height="48" alt="Unity" title="Unity" />
 
 </div>
 
