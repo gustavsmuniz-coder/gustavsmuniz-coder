@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/noir-eyes.svg" width="100%" alt="Olhos brancos da máscara do Spider-Noir sobre fundo preto" />
+<img src="./assets/knight-blink.svg" width="100%" alt="Olhos brancos piscando no escuro" />
 
 # Gustavo Suzart Muniz
 
@@ -88,5 +88,5 @@ Estou estudando **TypeScript e React Native**.
 ---
 
 <div align="center">
-  <sub>NOIR KNIGHT OS · <a href="https://tenor.com/view/spider-noir-gif-15126431138134228448">Spider-Noir no Tenor</a></sub>
+  <sub>NOIR KNIGHT OS</sub>
 </div>
