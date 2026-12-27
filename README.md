@@ -16,7 +16,9 @@
 
 Sou Gustavo, estudante do curso Técnico em Informática no CEEINFOR Mãe Stella, em Salvador. Gosto de criar interfaces que as pessoas possam adaptar ao seu jeito de aprender.
 
-No **[NeuroSuporte](https://graphenium7-dotcom.github.io/NeuroSuporte/)**, usei JavaScript para criar controles de contraste e tamanho de texto. No **[EducaTech VR](https://educatecvr.netlify.app/#laboratorio)**, meu TCC, modelei os três pavimentos da minha escola no Blender e ajudei a montar o ambiente virtual no Unity.
+No **[NeuroSuporte](https://graphenium7-dotcom.github.io/NeuroSuporte/)**, usei JavaScript para criar controles de contraste e tamanho de texto.
+
+No **[EducaTech VR](https://educatecvr.netlify.app/#laboratorio)**, nosso grupo de TCC usou **realidade virtual (VR)** para explorar a escola em 3D. Modelei os três pavimentos no Blender e ajudei a montar a experiência no Unity.
 
 Agora estudo **TypeScript e React Native** para levar minha experiência com desenvolvimento web para aplicativos móveis.
 
@@ -28,7 +30,7 @@ Agora estudo **TypeScript e React Native** para levar minha experiência com des
 | --- | --- | --- |
 | **Guia Amigo** | Protótipo estudantil de tecnologia assistiva. A demonstração reconhece cadeiras e mochilas e emite avisos em português. | [Demonstração](https://gustavsmuniz-coder.github.io/guia-amigo/#demonstracao) · [Repositório e créditos](https://github.com/gustavsmuniz-coder/guia-amigo) |
 | **NeuroSuporte** | Criei interfaces responsivas com HTML, CSS e JavaScript, controles de contraste e fonte, filtros e exportação de registros em CSV. | [Site](https://graphenium7-dotcom.github.io/NeuroSuporte/) · [Código da equipe](https://github.com/graphenium7-dotcom/NeuroSuporte) |
-| **EducaTech VR** | Modelei o prédio da escola no Blender e participei da montagem da experiência em Unity. | [Laboratório 3D](https://educatecvr.netlify.app/#laboratorio) · [Visita guiada](https://educatecvr.netlify.app/#projeto) |
+| **EducaTech VR** | Modelei a escola no Blender e participei do desenvolvimento da experiência de realidade virtual no Unity. | [Laboratório 3D](https://educatecvr.netlify.app/#laboratorio) · [Visita guiada](https://educatecvr.netlify.app/#projeto) |
 | **Monitoramento ambiental** | Desenvolvi simulações com Arduino, C++ e DHT22 para medir condições ambientais, contar pessoas e controlar a ventilação. | [Apresentação](https://testaaaaaak.my.canva.site/projeto-arduino-pc) · [Estação meteorológica](https://wokwi.com/projects/436101626989635585) · [Climatização](https://wokwi.com/projects/436190986020130817) · [Fluxo de pessoas](https://wokwi.com/projects/435941755762555905) |
 | **Biblioteca escolar** | Ajudei a idealizar e estruturar a consulta ao acervo e à disponibilidade de livros. | [Protótipo no Canva](https://testaaaaaak.my.canva.site/#page-4) |
 
