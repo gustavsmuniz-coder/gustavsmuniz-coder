@@ -6,7 +6,7 @@
 
 **`NOIR KNIGHT`** · Desenvolvimento front-end · Modelagem 3D · Salvador, BA
 
-[**LinkedIn**](https://www.linkedin.com/in/gustavo-suzart-4265203a3/) · [**Laboratório 3D**](https://educatecvr.netlify.app/#laboratorio) · [**Repositórios**](https://github.com/gustavsmuniz-coder?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/gustavosuzartmuniz/) · [**Laboratório 3D**](https://educatecvr.netlify.app/#laboratorio) · [**Repositórios**](https://github.com/gustavsmuniz-coder?tab=repositories)
 
 </div>
 
