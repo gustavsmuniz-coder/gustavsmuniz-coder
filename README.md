@@ -24,29 +24,13 @@ Atualmente estudo **TypeScript e React Native**.
 
 ### `02 // QUEST LOG` · Projetos
 
-#### NeuroSuporte · Desenvolvimento front-end
-
-Participei de todas as etapas, da ideia aos testes. Criei interfaces responsivas com **HTML, CSS e JavaScript**, implementei alto contraste e ajuste de fontes e desenvolvi o cadastro de registros com filtros, armazenamento local e exportação em CSV.
-
-[Acessar o NeuroSuporte ↗](https://graphenium7-dotcom.github.io/NeuroSuporte/) · [Ver o código no repositório da equipe ↗](https://github.com/graphenium7-dotcom/NeuroSuporte)
-
-#### EducaTech VR · Realidade virtual na educação
-
-Modelei o prédio escolar completo no **Blender**, incluindo salas, mobiliário e rampas de acesso. Também participei do desenvolvimento da experiência em **Unity**.
-
-[Explorar o laboratório 3D](https://educatecvr.netlify.app/#laboratorio) · [Assistir à visita guiada](https://educatecvr.netlify.app/#projeto)
-
-#### Monitoramento ambiental e de ocupação · Arduino
-
-Desenvolvi protótipos com **Arduino e C++** para monitorar condições ambientais e acompanhar a ocupação de espaços. As simulações usam o **DHT22** para medições ambientais e incluem exemplos de controle de ventilação e alertas de lotação.
-
-[Conhecer o projeto](https://testaaaaaak.my.canva.site/projeto-arduino-pc) · [Estação meteorológica](https://wokwi.com/projects/436101626989635585) · [Climatização](https://wokwi.com/projects/436190986020130817) · [Fluxo de pessoas](https://wokwi.com/projects/435941755762555905)
-
-#### Organização de bibliotecas · Planejamento e prototipagem
-
-Ajudei a idealizar e estruturar uma solução para consultar o acervo escolar. O protótipo mostra os livros e indica quais estão disponíveis.
-
-[Ver a biblioteca no Canva ↗](https://testaaaaaak.my.canva.site/#page-4)
+| Projeto | O que explorar | Links |
+| --- | --- | --- |
+| **Guia Amigo** | Protótipo estudantil de tecnologia assistiva. A demonstração reconhece cadeiras e mochilas e emite avisos em português. | [Demonstração](https://gustavsmuniz-coder.github.io/guia-amigo/#demonstracao) · [Repositório e créditos](https://github.com/gustavsmuniz-coder/guia-amigo) |
+| **NeuroSuporte** | Criei interfaces responsivas com HTML, CSS e JavaScript, controles de contraste e fonte, filtros e exportação de registros em CSV. | [Site](https://graphenium7-dotcom.github.io/NeuroSuporte/) · [Código da equipe](https://github.com/graphenium7-dotcom/NeuroSuporte) |
+| **EducaTech VR** | Modelei o prédio da escola no Blender e participei da montagem da experiência em Unity. | [Laboratório 3D](https://educatecvr.netlify.app/#laboratorio) · [Visita guiada](https://educatecvr.netlify.app/#projeto) |
+| **Monitoramento ambiental** | Desenvolvi simulações com Arduino, C++ e DHT22 para medir condições ambientais, contar pessoas e controlar a ventilação. | [Apresentação](https://testaaaaaak.my.canva.site/projeto-arduino-pc) · [Estação meteorológica](https://wokwi.com/projects/436101626989635585) · [Climatização](https://wokwi.com/projects/436190986020130817) · [Fluxo de pessoas](https://wokwi.com/projects/435941755762555905) |
+| **Biblioteca escolar** | Ajudei a idealizar e estruturar a consulta ao acervo e à disponibilidade de livros. | [Protótipo no Canva](https://testaaaaaak.my.canva.site/#page-4) |
 
 ### `03 // SKILL TREE` · Tecnologias
 
