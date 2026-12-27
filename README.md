@@ -14,11 +14,11 @@
 
 ### `01 // whoami`
 
-Sou de Salvador e estudo no curso **Técnico em Informática do CEEINFOR Mãe Stella**. Desenvolvo interfaces web com atenção à acessibilidade e crio ambientes 3D para realidade virtual.
+Sou Gustavo, estudante do curso Técnico em Informática no CEEINFOR Mãe Stella, em Salvador. Gosto de criar interfaces que as pessoas possam adaptar ao seu jeito de aprender.
 
-No meu TCC, transformei os três pavimentos da minha escola em uma maquete que você pode explorar pelo navegador.
+No **[NeuroSuporte](https://graphenium7-dotcom.github.io/NeuroSuporte/)**, usei JavaScript para criar controles de contraste e tamanho de texto. No **[EducaTech VR](https://educatecvr.netlify.app/#laboratorio)**, meu TCC, modelei os três pavimentos da minha escola no Blender e ajudei a montar o ambiente virtual no Unity.
 
-Atualmente estudo **TypeScript e React Native**.
+Agora estudo **TypeScript e React Native** para levar minha experiência com desenvolvimento web para aplicativos móveis.
 
 <br clear="right" />
 
