@@ -4,7 +4,9 @@
 
 # Gustavo Suzart Muniz
 
-**`NOIR KNIGHT`** · Desenvolvimento web · Modelagem 3D · Bahia, Brasil
+**`NOIR KNIGHT`** · Desenvolvimento front-end · Modelagem 3D · Salvador, BA
+
+[**LinkedIn**](https://www.linkedin.com/in/gustavo-suzart-4265203a3/) · [**Laboratório 3D**](https://educatecvr.netlify.app/#laboratorio) · [**Repositórios**](https://github.com/gustavsmuniz-coder?tab=repositories)
 
 </div>
 
@@ -12,23 +14,39 @@
 
 ### `01 // whoami`
 
-Curso o **3º ano do Técnico em Informática** no CEEINFOR Mãe Stella, na Bahia, com conclusão prevista para 2026.
+Sou de Salvador e estudo no curso **Técnico em Informática do CEEINFOR Mãe Stella**. Desenvolvo interfaces web com atenção à acessibilidade e crio ambientes 3D para realidade virtual.
 
-Trabalho com desenvolvimento web e modelagem 3D. No meu TCC, recriei o prédio da minha escola no Blender para uma experiência em realidade virtual.
+No meu TCC, transformei os três pavimentos da minha escola em uma maquete que você pode explorar pelo navegador.
 
-Estou estudando **TypeScript e React Native**.
+Atualmente estudo **TypeScript e React Native**.
 
 <br clear="right" />
 
 ### `02 // QUEST LOG` · Projetos
 
-| Projeto | Minha participação |
-| --- | --- |
-| **EducaTech VR** · TCC | Modelei todo o prédio escolar no **Blender** e participei do desenvolvimento da experiência em **Unity**. |
-| **Monitor ambiental e de ocupação** | Desenvolvi um sistema de monitoramento com os sensores **DHT11** e **BMP180**. |
-| **Organização de bibliotecas** | Ajudei a definir a ideia inicial e a estruturar a solução para bibliotecas. |
+#### NeuroSuporte · Desenvolvimento front-end
 
-[Ver meus repositórios públicos ↗](https://github.com/gustavsmuniz-coder?tab=repositories)
+Participei de todas as etapas, da ideia aos testes. Criei interfaces responsivas com **HTML, CSS e JavaScript**, implementei alto contraste e ajuste de fontes e desenvolvi o cadastro de registros com filtros, armazenamento local e exportação em CSV.
+
+[Ver o código no repositório da equipe ↗](https://github.com/graphenium7-dotcom/NeuroSuporte)
+
+#### EducaTech VR · Realidade virtual na educação
+
+Modelei o prédio escolar completo no **Blender**, incluindo salas, mobiliário e rampas de acesso. Também participei do desenvolvimento da experiência em **Unity**.
+
+[Explorar o laboratório 3D](https://educatecvr.netlify.app/#laboratorio) · [Assistir à visita guiada](https://educatecvr.netlify.app/#projeto)
+
+#### Monitoramento ambiental e de ocupação · Arduino
+
+Desenvolvi protótipos com **Arduino e C++** para monitorar condições ambientais e acompanhar a ocupação de espaços. As simulações usam o **DHT22** para medições ambientais e incluem exemplos de controle de ventilação e alertas de lotação.
+
+[Conhecer o projeto](https://testaaaaaak.my.canva.site/projeto-arduino-pc) · [Estação meteorológica](https://wokwi.com/projects/436101626989635585) · [Climatização](https://wokwi.com/projects/436190986020130817) · [Fluxo de pessoas](https://wokwi.com/projects/435941755762555905)
+
+#### Organização de bibliotecas · Planejamento e prototipagem
+
+Ajudei a idealizar e estruturar uma solução para consultar o acervo escolar. O protótipo mostra os livros e indica quais estão disponíveis.
+
+[Ver a biblioteca no Canva ↗](https://testaaaaaak.my.canva.site/#page-4)
 
 ### `03 // SKILL TREE` · Tecnologias
 
@@ -43,6 +61,10 @@ Estou estudando **TypeScript e React Native**.
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js" />
   &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/csharp/csharp-original.svg" width="42" height="42" alt="C#" title="C#" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++" title="C++" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/arduino/arduino-original.svg" width="42" height="42" alt="Arduino" title="Arduino" />
   &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/blender/blender-original.svg" width="42" height="42" alt="Blender" title="Blender" />
   &nbsp;
