@@ -28,7 +28,7 @@ Atualmente estudo **TypeScript e React Native**.
 
 Participei de todas as etapas, da ideia aos testes. Criei interfaces responsivas com **HTML, CSS e JavaScript**, implementei alto contraste e ajuste de fontes e desenvolvi o cadastro de registros com filtros, armazenamento local e exportação em CSV.
 
-[Ver o código no repositório da equipe ↗](https://github.com/graphenium7-dotcom/NeuroSuporte)
+[Acessar o NeuroSuporte ↗](https://graphenium7-dotcom.github.io/NeuroSuporte/) · [Ver o código no repositório da equipe ↗](https://github.com/graphenium7-dotcom/NeuroSuporte)
 
 #### EducaTech VR · Realidade virtual na educação
 
